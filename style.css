@@ -1,0 +1,106 @@
+/* Cài đặt chung */
+body {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    color: #333;
+    background-color: #fff9f9; /* Màu nền hồng rất nhạt */
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: #e85a70; /* Màu hồng dâu */
+}
+
+/* Banner */
+.hero {
+    /* THAY ẢNH NỀN Ở ĐÂY: Chọn ảnh hoa, màu sắc tươi sáng, dễ thương */
+    background-image: url('https://via.placeholder.com/1920x600.png?text=Chọn+một+ảnh+nền+dễ+thương+nhé');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    color: white;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.3);
+    display: inline-block;
+    padding: 20px 40px;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin: 0;
+    color: white;
+}
+
+/* Phần tạo lời chúc */
+.input-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#name-input {
+    padding: 12px;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    width: 300px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#name-input:focus {
+    border-color: #e85a70;
+}
+
+#generate-btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #e85a70;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#generate-btn:hover {
+    background-color: #d14f62;
+}
+
+.wish-card {
+    background-color: #fff;
+    border-left: 5px solid #e85a70;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: left;
+    transition: opacity 0.5s, transform 0.5s;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(20px);
+    display: none;
+}
+
+/* Chân trang */
+footer {
+    background-color: #e85a70;
+    color: white;
+    padding: 20px;
+    margin-top: 50px;
+}
